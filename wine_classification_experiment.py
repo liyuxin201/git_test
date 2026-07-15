@@ -4,6 +4,7 @@ from pathlib import Path
 
 import numpy as np
 
+# 测试
 
 RANDOM_SEED = 20260713
 DATA_FILE = Path(__file__).with_name("wine.data")
